@@ -1,0 +1,29 @@
+# Data Output Files
+# Exclude raw collected, processed deltas, and perfmon pivoted csv files
+*.csv
+*.blg
+
+# Local CLI/Agent Cache Directories
+.antigravitycli/
+.antigravity/
+.gemini/
+
+# Editor and IDE configurations
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# System & OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.log
+
+
+.DS_Store
